@@ -1,5 +1,19 @@
 # Changelog
 
+## Krodin v0.6.7-beta.1
+
+A small patch for scrolling in the Mods window.
+
+### Changes
+
+- **Mods window scrolls reliably.** Scrolling the Installed and Search lists now works wherever the mouse is. Before, it did nothing while the mouse was over a mod's name or details, which happened more often the more mods you had downloaded.
+
+If you said yes to automatic updates, Krodin offers this update the next time you start it.
+
+### Complete list of changes
+
+- Mods: the Installed and Search lists scroll with the mouse over a mod's name or details
+
 ## Krodin v0.6.6-beta.1
 
 A small patch for custom team names and enemy health bars.
