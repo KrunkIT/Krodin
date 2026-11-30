@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="392" viewBox="0 0 720 392" role="img" aria-label="Krunker parity by area, 55% overall">
+<title>Krunker parity by area: 55% overall</title>
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#338ced" fill-opacity="0.35"/><rect width="3" height="6" fill="#338ced"/></pattern></defs>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<text x="0" y="22" font-size="18" font-weight="600" fill="#e6edf3">Krunker parity: 55%</text>
+<text x="0" y="42" font-size="12" fill="#9198a1">291 features counted: 112 done, 98 partial, 81 missing (done = 1, partial = 0.5)</text>
+<g><title>Movement: 77% (9 done, 5 partial, 1 missing)</title>
+<text x="190" y="77" font-size="13" text-anchor="end" fill="#e6edf3">Movement</text>
+<rect x="200" y="67" width="340" height="12" rx="4" fill="#262c36"/>
+<rect x="406.0" y="67" width="111.3" height="12" rx="4" fill="url(#hatch)"/>
+<rect x="200" y="67" width="204.0" height="12" rx="4" fill="#338ced"/>
+<text x="552" y="77" font-size="13" font-weight="600" fill="#e6edf3">77%</text>
+<text x="598" y="77" font-size="12" fill="#9198a1">9 / 5 / 1</text></g>
+<g><title>Weapons &amp; classes: 68% (38 done, 15 partial, 14 missing)</title>
+<text x="190" y="107" font-size="13" text-anchor="end" fill="#e6edf3">Weapons &amp; classes</text>
+<rect x="200" y="97" width="340" height="12" rx="4" fill="#262c36"/>
+<rect x="394.8" y="97" width="74.1" height="12" rx="4" fill="url(#hatch)"/>
+<rect x="200" y="97" width="192.8" height="12" rx="4" fill="#338ced"/>
+<text x="552" y="107" font-size="13" font-weight="600" fill="#e6edf3">68%</text>
+<text x="598" y="107" font-size="12" fill="#9198a1">38 / 15 / 14</text></g>
+<g><title>Modes: 54% (5 done, 34 partial, 2 missing)</title>
+<text x="190" y="137" font-size="13" text-anchor="end" fill="#e6edf3">Modes</text>
+<rect x="200" y="127" width="340" height="12" rx="4" fill="#262c36"/>
+<rect x="243.5" y="127" width="280.0" height="12" rx="4" fill="url(#hatch)"/>
+<rect x="200" y="127" width="41.5" height="12" rx="4" fill="#338ced"/>
+<text x="552" y="137" font-size="13" font-weight="600" fill="#e6edf3">54%</text>
+<text x="598" y="137" font-size="12" fill="#9198a1">5 / 34 / 2</text></g>
+<g><title>Custom games: 50% (0 done, 7 partial, 0 missing)</title>
+<text x="190" y="167" font-size="13" text-anchor="end" fill="#e6edf3">Custom games</text>
+<rect x="200" y="157" width="340" height="12" rx="4" fill="#262c36"/>
+<rect x="200.0" y="157" width="340.0" height="12" rx="4" fill="url(#hatch)"/>
+<text x="552" y="167" font-size="13" font-weight="600" fill="#e6edf3">50%</text>
+<text x="598" y="167" font-size="12" fill="#9198a1">0 / 7 / 0</text></g>
+<g><title>Maps: 57% (7 done, 3 partial, 5 missing)</title>
+<text x="190" y="197" font-size="13" text-anchor="end" fill="#e6edf3">Maps</text>
+<rect x="200" y="187" width="340" height="12" rx="4" fill="#262c36"/>
+<rect x="360.7" y="187" width="66.0" height="12" rx="4" fill="url(#hatch)"/>
+<rect x="200" y="187" width="158.7" height="12" rx="4" fill="#338ced"/>
+<text x="552" y="197" font-size="13" font-weight="600" fill="#e6edf3">57%</text>
+<text x="598" y="197" font-size="12" fill="#9198a1">7 / 3 / 5</text></g>
+<g><title>HUD &amp; menus: 63% (28 done, 6 partial, 15 missing)</title>
+<text x="190" y="227" font-size="13" text-anchor="end" fill="#e6edf3">HUD &amp; menus</text>
+<rect x="200" y="217" width="340" height="12" rx="4" fill="#262c36"/>
+<rect x="396.3" y="217" width="39.6" height="12" rx="4" fill="url(#hatch)"/>
+<rect x="200" y="217" width="194.3" height="12" rx="4" fill="#338ced"/>
+<text x="552" y="227" font-size="13" font-weight="600" fill="#e6edf3">63%</text>
+<text x="598" y="227" font-size="12" fill="#9198a1">28 / 6 / 15</text></g>
+<g><title>Settings: 48% (7 done, 14 partial, 8 missing)</title>
+<text x="190" y="257" font-size="13" text-anchor="end" fill="#e6edf3">Settings</text>
+<rect x="200" y="247" width="340" height="12" rx="4" fill="#262c36"/>
+<rect x="284.1" y="247" width="162.1" height="12" rx="4" fill="url(#hatch)"/>
+<rect x="200" y="247" width="82.1" height="12" rx="4" fill="#338ced"/>
+<text x="552" y="257" font-size="13" font-weight="600" fill="#e6edf3">48%</text>
+<text x="598" y="257" font-size="12" fill="#9198a1">7 / 14 / 8</text></g>
+<g><title>Skins &amp; cosmetics: 17% (1 done, 8 partial, 20 missing)</title>
+<text x="190" y="287" font-size="13" text-anchor="end" fill="#e6edf3">Skins &amp; cosmetics</text>
+<rect x="200" y="277" width="340" height="12" rx="4" fill="#262c36"/>
+<rect x="213.7" y="277" width="91.8" height="12" rx="4" fill="url(#hatch)"/>
+<rect x="200" y="277" width="11.7" height="12" rx="4" fill="#338ced"/>
+<text x="552" y="287" font-size="13" font-weight="600" fill="#e6edf3">17%</text>
+<text x="598" y="287" font-size="12" fill="#9198a1">1 / 8 / 20</text></g>
+<g><title>Netcode / multiplayer: 69% (14 done, 5 partial, 5 missing)</title>
+<text x="190" y="317" font-size="13" text-anchor="end" fill="#e6edf3">Netcode / multiplayer</text>
+<rect x="200" y="307" width="340" height="12" rx="4" fill="#262c36"/>
+<rect x="400.3" y="307" width="68.8" height="12" rx="4" fill="url(#hatch)"/>
+<rect x="200" y="307" width="198.3" height="12" rx="4" fill="#338ced"/>
+<text x="552" y="317" font-size="13" font-weight="600" fill="#e6edf3">69%</text>
+<text x="598" y="317" font-size="12" fill="#9198a1">14 / 5 / 5</text></g>
+<g><title>Clans: 23% (3 done, 1 partial, 11 missing)</title>
+<text x="190" y="347" font-size="13" text-anchor="end" fill="#e6edf3">Clans</text>
+<rect x="200" y="337" width="340" height="12" rx="4" fill="#262c36"/>
+<rect x="270.0" y="337" width="20.7" height="12" rx="4" fill="url(#hatch)"/>
+<rect x="200" y="337" width="68.0" height="12" rx="4" fill="#338ced"/>
+<text x="552" y="347" font-size="13" font-weight="600" fill="#e6edf3">23%</text>
+<text x="598" y="347" font-size="12" fill="#9198a1">3 / 1 / 11</text></g>
+<rect x="200" y="366" width="12" height="12" rx="2" fill="#338ced"/>
+<text x="218" y="376" font-size="12" fill="#9198a1">done</text>
+<rect x="270" y="366" width="12" height="12" rx="2" fill="url(#hatch)"/>
+<text x="288" y="376" font-size="12" fill="#9198a1">partial (counts half)</text>
+<text x="598" y="376" font-size="12" fill="#9198a1">done / partial / missing</text>
+</g>
+</svg>
