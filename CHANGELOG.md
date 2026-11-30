@@ -1,5 +1,21 @@
 # Changelog
 
+## Krodin v0.6.6-beta.1
+
+A small patch for custom team names and enemy health bars.
+
+### Changes
+
+- **Custom team names.** When the host of a custom game or comp lobby renames the teams, Krodin now shows those names on the scoreboard, the team picker, the HUD and the end screen, as Krunker does. Before, Krodin always showed the default team names.
+- **Enemy health bars disappear at once.** When an enemy goes behind cover, their health bar and name now vanish immediately instead of lingering and fading out. They still fade in briefly when the enemy comes into view.
+
+If you said yes to automatic updates, Krodin offers this update the next time you start it.
+
+### Complete list of changes
+
+- Custom games and comp lobbies: the host's team names now show instead of the defaults
+- Enemy health bars and names hide as soon as the enemy is out of sight (no fade-out)
+
 ## Krodin v0.6.5-beta.1
 
 A patch that adds a developer console and team location pings, makes health regen in Local Practice work like Krunker's, and fixes several visual bugs.
