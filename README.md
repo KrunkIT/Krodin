@@ -4,6 +4,20 @@ Krodin is a native client for [Krunker.io](https://krunker.io), with OpenGL and 
 
 This repository only hosts Krodin's releases. The source code is private.
 
+## Krunker parity
+
+How much of Krunker Krodin covers, feature by feature. A feature counts as 1 when it works in normal play, 0.5 when it partly works, and 0 when it's missing. Social features and the market are left out. Updated with each release.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="parity/badge-dark.svg">
+  <img alt="Krunker parity" src="parity/badge-light.svg">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="parity/areas-dark.svg">
+  <img alt="Krunker parity by area" src="parity/areas-light.svg">
+</picture>
+
 ## Download
 
 Get the latest build from [Releases](../../releases). Pick one:
