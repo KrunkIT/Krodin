@@ -1,5 +1,37 @@
 # Changelog
 
+## Krodin v0.6.5-beta.1
+
+A patch that adds a developer console and team location pings, makes health regen in Local Practice work like Krunker's, and fixes several visual bugs.
+
+### Changes
+
+- **Developer console.** Turn it on in Settings > Gameplay > **Enable developer console** (off by default), then press **`** (backtick) to open it, like in Valve games.
+  - Type `help` for the list of commands and `find <text>` to search them.
+  - Commands such as `sensitivity`, `fov`, `fps_max`, `cl_showfps` and `net_graph` change the same settings as the menu.
+  - `bind`, `alias` and `exec` work, and `cfg/autoexec.cfg` runs at startup.
+  - `connect`, `retry`, `disconnect` and `status` are there too.
+- **Next map in Local Practice has its own bind.** It used to be the backtick, which now opens the console. The new default is **M**, and you can change it under Key binds > **Next map (Local Practice)**. It only works while you're in game, not while you're typing in the menu.
+- **Team location ping.** Press **middle mouse** in Krunker ranked and comp lobbies to mark a spot for your team, as in Krunker. You can rebind it under Key binds > **Ping position (Ranked / Comp)**.
+- **Krunker's health regen in Local Practice.** Health now regenerates in steps every half second, after 5 seconds without taking damage, the way Krunker does it. Before, it healed smoothly at about twice Krunker's rate. Respawning also follows Krunker: it happens automatically after 2.8 seconds, and Escape holds it.
+- **No more nameplate flash on spawn.** Enemy health bars and names no longer flash for a split second when you spawn.
+- **Frontier.** Around the third hardpoint, nameplates no longer show through walls.
+- **Knife throws.** Other players' arms no longer come off during a knife throw wind-up.
+- **Player List.** It no longer shows empty rows with no name.
+
+If you said yes to automatic updates, Krodin offers this update the next time you start it.
+
+### Complete list of changes
+
+- Developer console: Settings > Gameplay > Enable developer console, opened with backtick; settings commands, bind, alias, exec, autoexec.cfg
+- Local Practice: Next map is now a bind (default M) instead of backtick
+- Team location ping (middle mouse) in Krunker ranked and comp lobbies
+- Local Practice: Krunker's stepped class health regen and 2.8 s automatic respawn
+- Enemy nameplates no longer flash when you spawn
+- Frontier: nameplates no longer show through walls near the third hardpoint
+- Other players' arms stay attached during a knife throw wind-up
+- Player List: no empty rows with no name
+
 ## Krodin v0.6.4-beta.1
 
 A patch with Krunker's animated knife skins and a fix for how other players hold their knife.
