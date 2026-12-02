@@ -1,5 +1,27 @@
 # Changelog
 
+## Krodin v0.6.8-beta.1
+
+Link Discord for the Krodin queue, plus fixes for other players' arms, weapon switching and team pings.
+
+### Changes
+
+- **Link Discord.** A new Link Discord button under Local Practice connects Krodin to your Discord account for the Krodin queue. Once linked, when your queued match is ready, Krodin joins it by itself. Use Unlink to switch accounts.
+- **Other players' arms look right again.** Another player's right arm could sink into their body after they fired, or they could get stuck with their arms raised. Shot recoil now only moves your own view model, and it settles back as it should.
+- **No more weapon flicker when switching at high ping.** On Krodin servers, switching weapons with high ping could make your gun flick back and forth until the server caught up. The switch now happens once and stays.
+- **Team pings land where you aim on Hardpoint sites.** Pinging on or inside a Hardpoint site put the marker on the site's invisible outline. It now lands on the floor, as in Krunker.
+- **Accurate ping on Krodin servers.** The ping shown on Krodin servers is now your real round trip, without the extra jumps it used to show.
+
+If you said yes to automatic updates, Krodin offers this update the next time you start it.
+
+### Complete list of changes
+
+- Link Discord under Local Practice; linked clients join their queued match automatically
+- Other players' arms no longer sink into their body or stay raised after shooting
+- Krodin servers: weapon switches no longer flicker at high ping
+- Team pings pass through Hardpoint sites and bomb sites to the floor
+- Krodin servers: the displayed ping is the real round trip
+
 ## Krodin v0.6.7-beta.1
 
 A small patch for scrolling in the Mods window.
