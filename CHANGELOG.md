@@ -1,5 +1,49 @@
 # Changelog
 
+## Krodin v0.7.0-beta.1
+
+Menus close with Esc or a click outside, Discord Rich Presence, Krunker's end screen after a disconnect, and the Invalid Version fix.
+
+### New
+
+- **Esc and clicking outside close menus.** Esc closes the topmost menu, one layer at a time, and a click outside a panel or popup closes it too. Confirm dialogs treat closing as Cancel. On Home, Esc still resumes the game.
+- **The end screen stays after Krunker disconnects you.** When a comp or ranked game ends and Krunker shows its Disconnected message, press **Esc** to show the leaderboard again, and Esc again to hide it. A new join clears it.
+- **Discord Rich Presence.** Your Discord profile now shows what you're doing in Krodin: in the menu, in Local Practice, in a Krunker lobby or in a queue match, with the round and score. It never includes names, addresses or invites. Turn it off in Settings > Gameplay > **Discord Rich Presence**.
+- **Wallbangs and collaterals in Local Practice.** Shots can pass through thin walls and objects the way they do in Krunker, with each weapon's own pierce, and damage falloff follows Krunker's for direct hits too.
+
+### Changes
+
+- **Fixed the Invalid Version issue.** Krunker lobbies no longer kick you a few seconds into a game after Krunker's update.
+- **Your own name instead of "You".** The scoreboard, chat and lobby lists show your name instead of "You".
+- **Queue matches show up everywhere.** The queue match pop-up now appears in Local Practice, in Krunker lobbies and mid-game too. A new **Join a queue match** box on the Discord page takes the join line from the bot's Join info button and joins it. If the queue can't be reached, the page says so and offers Retry now.
+- **Mods over 64 MB are refused.** A mod with a file larger than 64 MB once unpacked is no longer installed, instead of filling your disk or failing with a texture error.
+
+### Also included: the 0.6.1 to 0.6.8 patches
+
+Coming from 0.6.0? These patches are part of 0.7.0 too:
+
+- **Click to Play** in comp and ranked, as in Krunker, with no reason text in the menu (0.6.1).
+- **Ping graph** (Settings > HUD > Performance), and no weapon visibility chat messages (0.6.2).
+- **Player badges** on the boards, a **crosshair Scale** slider, clicking off the Player List closes it, the knife pull-out sound, and a clear message instead of a freeze when the graphics driver stops responding (0.6.3).
+- **Animated knife skins** (Void Slicer, Redux, Plasma Ball, Galaxys, Void Fractured), other players hold their knife properly, and the kill cam shows the gun that killed you (0.6.4).
+- **Developer console** (Settings > Gameplay, backtick), **team location ping** on middle mouse, Krunker's health regen and respawn in Local Practice, and a separate Next map bind (M) (0.6.5).
+- **Custom team names** on the scoreboard and HUD, and enemy health bars that vanish at once behind cover (0.6.6).
+- **Mods window scrolling** works wherever the mouse is (0.6.7).
+- **Link Discord** for the Krodin queue (it joins your match by itself), other players' arms after shooting, no weapon flicker when switching, and team pings that land on the floor on Hardpoint sites (0.6.8).
+
+If you said yes to automatic updates, Krodin offers this update the next time you start it.
+
+### Complete list of changes
+
+- Esc and clicking outside close the topmost menu
+- Esc shows and hides the end-screen leaderboard after Krunker disconnects you
+- Discord Rich Presence with an off switch in Settings > Gameplay
+- Wallbangs, collaterals and Krunker's damage falloff in Local Practice
+- Fixed the Invalid Version issue
+- Your own name instead of "You" in the scoreboard, chat and lobby lists
+- Queue match pop-up in every state, a Join a queue match box and a retry on the Discord page
+- Refuse mod files over 64 MB
+
 ## Krodin v0.6.8-beta.1
 
 Link Discord for the Krodin queue, plus fixes for other players' arms, weapon switching and team pings.
