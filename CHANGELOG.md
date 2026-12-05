@@ -1,5 +1,26 @@
 # Changelog
 
+## Krodin v0.7.1-beta.1
+
+Discord Rich Presence now works, an aspect ratio setting, and experimental Lua scripting.
+
+### New
+
+- **Aspect ratio override.** Settings has a new **Aspect ratio** option, also available as the `cl_aspect` console variable. Pick a ratio and the game is drawn at it and stretched to fill your window. Extreme values like 2:1 work. Menus and the HUD aren't stretched.
+- **Lua scripting (experimental).** Krodin can run small Lua scripts that change cosmetic things on your own screen: add console commands, tint the sky, and adjust a few crosshair, readout and volume settings. Scripts can't see other players, read your input, or touch files or the network. They're off until you turn them on with `script_enable`, and a sample (`sky_color`) is included. **This is experimental: commands and the API may change between versions.** Documentation is in the `docs\scripting` folder next to Krodin.exe. Turn on the developer console (Settings > Gameplay) to use it.
+
+### Changes
+
+- **Fixed Discord Rich Presence on Windows.** It didn't connect to Discord at all in 0.7.0. It does now, and your profile shows what you're doing in Krodin. Turn it off in Settings > Gameplay > **Discord Rich Presence**.
+
+If you said yes to automatic updates, Krodin offers this update the next time you start it.
+
+### Complete list of changes
+
+- Fixed Discord Rich Presence not connecting on Windows
+- Aspect ratio override (Settings and `cl_aspect`)
+- Experimental Lua scripting with a sky colour sample and documentation
+
 ## Krodin v0.7.0-beta.1
 
 Menus close with Esc or a click outside, Discord Rich Presence, Krunker's end screen after a disconnect, and the Invalid Version fix.
