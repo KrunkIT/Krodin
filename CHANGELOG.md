@@ -1,5 +1,89 @@
 # Changelog
 
+## Krodin v0.7.4-beta.1
+
+Weapon skins, console cfg files and a Krunker settings converter, plus impact smoke and a sniper zoom setting.
+
+### New
+
+- **Weapon skins.** Pick a skin for your weapon in the Loadout tab: click **Primary** or **Secondary**, then choose a skin from the list (or Default). Skins of Relic rarity and above are available for six weapons: the Sniper, Assault Rifle, SMG, Revolver, LMG and Semi Auto. Your pick shows on your own weapon in Krunker lobbies, Local Practice and the Loadout preview. In Krunker lobbies you also see the skins other players wear on these weapons.
+  - Other players can't see your skin yet.
+  - About half of Krunker's skins can't be drawn yet and fall back to the normal weapon.
+  - Skins are downloaded from Krunker's asset server the first time they are used and cached, so a skin can appear a moment after you pick it.
+- **Console cfg files and a Krunker settings converter.**
+  - The developer console (turn it on in Settings > Gameplay) has many more variables, so most of what you can change in Settings now has a console command: mouse and sensitivity, FPS and video, audio, weapon view (position, FOV, bob, which weapons show), crosshair, throw crosshair, hitmarker, HUD, scope, chat, shadows and lighting, trails, tracers and impact holes. `cvarlist` lists them and `help <name>` explains one.
+  - `exec <name>` runs a cfg file from the cfg folder, and a file called `autoexec.cfg` in that folder runs every time Krodin starts. autoexec.cfg only runs while the developer console is turned on. The cfg folder is `%LOCALAPPDATA%\Krodin\settings\cfg` (in a portable install it is the `cfg` folder next to Krodin.exe).
+  - **`cfgconvert`** turns your Krunker settings into a cfg. In Krunker, open Settings > Export and save the text as a file in the cfg folder. Then in the console run `cfgconvert <file> [name]` and `exec <name>`. It prints what it converted and what it skipped, and never overwrites a file unless you add `--force`. Text values (like image links) and key binds are not copied, and a render scale above 100% is capped unless you add `--allow-high-render-scale`.
+  - The zip has a **cfg-samples** folder. `sample.cfg` is a documented template, and `players` has cfgs converted from five players' Krunker settings. Nothing copies them for you: copy the one you want into the cfg folder and run `exec sample` (or `exec <name>`).
+- **Console text size.** The console text was small. Hold **Ctrl** and scroll the mouse wheel, or press **Ctrl +** and **Ctrl -**, to resize it (**Ctrl 0** resets). There is also a **Console text size** slider under Settings > Gameplay > Developer console, and a `con_scale` variable.
+- **Impact smoke.** Bullets that hit a wall now throw up Krunker's small puffs of smoke, together with the bullet hole. It follows the Impact holes setting.
+- **Hit sounds on Krodin servers.** Hitting a player plays the hit sound, and a headshot kill plays the crit sound. A non-lethal headshot still plays the normal hit sound for now; telling those apart comes later.
+
+### Changes
+
+- **Sniper zoom is instant now, like Krunker.** Scoped weapons used to ease into the zoom. They now snap to full zoom the moment you finish aiming, as in Krunker. If you liked the old animation, turn on **ADS zoom animation (scoped weapons)** in Settings > Gameplay > View model (`cl_ads_zoom_anim 1` in the console). It is off by default.
+
+If you said yes to automatic updates, Krodin offers this update the next time you start it.
+
+### Complete list of changes
+
+- Weapon skins for the Sniper, Assault Rifle, SMG, Revolver, LMG and Semi Auto (Relic and above), drawn on other players' weapons in Krunker lobbies
+- Skin picker for Primary and Secondary in the Loadout tab, used on your own weapon and the Loadout preview
+- Skins downloaded on first use and cached
+- Impact smoke puffs where bullets hit
+- ADS zoom animation setting (cl_ads_zoom_anim), off by default for Krunker's instant sniper zoom
+- Console text size (con_scale, Ctrl + wheel, Ctrl + and Ctrl -)
+- Many new console variables for the Settings menu's values
+- Sample cfg files (cfg-samples in the zip) and the Krunker settings to cfg converter
+- cfgconvert console command
+- Hit sound and crit sound on Krodin servers
+
+## Krodin v0.7.3-beta.1
+
+Hotfix for Krunker's latest update, plus its weapon balance changes.
+
+### Changes
+
+- **Works with Krunker's newest build again.** Krunker changed how the game talks to its servers, and with 0.7.2 you could be kicked a few seconds after joining. Update to this version to play on Krunker's current servers.
+- **Krunker 10.0.9 weapon balance.** The LMG class has 190 HP and fires every 130 ms. The Akimbo Uzi class has 100 HP and its damage drops off less (11). The Assault Rifle's damage drops off slightly more (9). The Blaster does 48 damage and reaches 700.
+
+If you said yes to automatic updates, Krodin offers this update the next time you start it.
+
+### Complete list of changes
+
+- Followed Krunker's new network packet counter
+- LMG, Akimbo Uzi, Assault Rifle and Blaster balance from Krunker 10.0.9
+
+## Krodin v0.7.2-beta.1
+
+More live Krunker game modes, plus rockets, kill effects and medal settings.
+
+### New
+
+- **More live game modes.** Krunker's rules and HUD now work in these lobbies:
+  - **Classic FFA, Chaos Snipers and Kranked FFA** play with their own movement, weapon and health rules. Kranked FFA has its countdown and bonus speed, reload and fire rate.
+  - **Capture the Flag** shows the flags, their markers, the status lines and the action-feed lines.
+  - **Kill Confirmed and Deposit** show tags, the carried-tags box and the Deposit markers.
+- **Rockets and streak bombs are drawn in flight**, so you can see them coming.
+- **Kill effect.** A puff of smoke appears where other players die, and explosions throw lit debris.
+- **Medals settings.** **Show Medals** and **Play Medal Sounds** are new options.
+
+### Changes
+
+- **One "Kill and explosion effects" switch** now controls both the kill effect and explosions.
+
+If you said yes to automatic updates, Krodin offers this update the next time you start it.
+
+### Complete list of changes
+
+- Live Classic FFA, Chaos Snipers and Kranked FFA rules and HUD
+- Live Capture the Flag
+- Live Kill Confirmed and Deposit
+- Rockets and streak bombs drawn in flight
+- Kill effect smoke and lit explosion debris
+- Show Medals and Play Medal Sounds settings
+- One Kill and explosion effects switch
+
 ## Krodin v0.7.1-beta.1
 
 Discord Rich Presence now works, an aspect ratio setting, and experimental Lua scripting.
