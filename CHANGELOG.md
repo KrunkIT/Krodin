@@ -1,5 +1,36 @@
 # Changelog
 
+## Krodin v0.7.5-beta.1
+
+Krunker's latest update, plus an experimental Direct3D 11 renderer for GPUs that struggle with OpenGL or Vulkan.
+
+### Fixes
+
+- **Fixed the Invalid Version issue** after Krunker's latest update.
+
+### Changes
+
+- **Weapon balance follows Krunker's latest update:**
+  - **LMG class (Spray N Pray):** health 190 → 180, LMG ammo 50 → 60
+  - **Akimbo Uzi:** ammo 28 → 32, damage dropoff 11 → 13
+  - **Semi Auto:** reload time 1350 ms → 1200 ms, fire rate 145 ms → 150 ms
+  - **Blaster:** damage 48 → 45, ammo 16 → 20, projectile speed 1 → 1.1, wall jumps 3 → 2
+  - **Assault Rifle:** damage dropoff 9 → 8
+
+### New
+
+- **Direct3D 11 renderer (experimental, Windows).** Turn on **Direct3D 11 Renderer** in Settings, next to Vulkan Renderer, then restart Krodin. You can also start Krodin with `--d3d11`. It needs a GPU with Direct3D 11.1. It is off by default, and NVIDIA Reflex still needs Vulkan.
+- **Automatic fallback.** If your GPU can't start OpenGL 4.5 (or Vulkan), Krodin now switches to Direct3D 11 by itself instead of failing to open, and shows a short notice. Updating your GPU driver may fix it.
+
+If you said yes to automatic updates, Krodin offers this update the next time you start it.
+
+### Complete list of changes
+
+- Fixed the Invalid Version issue after Krunker's latest update
+- Weapon and class balance from Krunker's latest update (LMG, Akimbo Uzi, Semi Auto, Blaster, Assault Rifle)
+- Experimental Direct3D 11 renderer (setting and --d3d11)
+- Automatic Direct3D 11 fallback when OpenGL 4.5 can't start
+
 ## Krodin v0.7.4-beta.1
 
 Weapon skins, console cfg files and a Krunker settings converter, plus impact smoke and a sniper zoom setting.
