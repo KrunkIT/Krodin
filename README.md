@@ -1,5 +1,7 @@
 # Krodin
 
+[![Total downloads](https://img.shields.io/github/downloads/KrunkIT/Krodin/total?label=downloads)](https://github.com/KrunkIT/Krodin/releases)
+
 Krodin is a native client for [Krunker.io](https://krunker.io), with OpenGL and Vulkan renderers. It plays in live Krunker lobbies (public, custom and ranked) and on Krodin's own servers.
 
 This repository only hosts Krodin's releases. The source code is private.
