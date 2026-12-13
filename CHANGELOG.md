@@ -1,5 +1,78 @@
 # Changelog
 
+## Krodin v0.8.0-beta.1
+
+Krunker's lighting, six more weapons and killstreaks, weapon skins on every gun, spectating, and many more of Krunker's settings.
+
+### New
+
+- **Lighting that matches Krunker.** Maps are now lit the way Krunker lights them. Sunlit ground and walls are brighter and warmer, and fog thickens with distance the way it does in Krunker. Animated knife skins (such as Void Slicer and Galaxys) are drawn a little darker and more saturated, like Krunker.
+- **More weapons and killstreaks in Krunker lobbies:**
+  - The **Akimbo Pistol** and **Noob Tube** secondaries, which also appear in Gun Game.
+  - **War Machine**, **Juggernaut** (the Minigun) and **Slimer** (shoot slime pads onto floors, walls and ceilings and bounce off them).
+  - **Airdrop.** The crate falls and lands, and you claim it by holding the new **Interact** bind (G).
+- **Gun Game.** Your weapon now changes when the game promotes you after a kill or sets you back after a melee death.
+- **Weapon skins on every gun.** Skins that are double-sided, cut out or see-through now draw correctly, and skins that come with their own gun model (including the Shotgun's) show that model.
+- **Spectating.** In lobbies that allow spectators, a **Spectate** switch in the lobby screen joins as a spectator.
+- **Rejoin after a lost connection in custom comp lobbies.** If your connection to a custom comp lobby drops, Krodin rejoins the same game by itself and asks for your team again. Public lobbies and ranked are never rejoined.
+- **All of Krunker's crosshairs.** Crosshair type now offers Off, Dynamic, Shapes, Layered, Image and Precision, and the throwing crosshair offers Shapes and Image. Imported Krunker settings use the same types.
+- **The mouse wheel switches weapons**, like in Krunker. It's on by default, with Krunker's **Scroll Wheel Switches Weapons** and **Scroll Direction** options in Settings > Gameplay. Binding Scroll to an action turns wheel switching off, as in Krunker.
+- **Network settings.** **Show Network Stats** (Settings > HUD) shows Krunker's packet panel, and **Lag Compensation** (Settings > Gameplay > Network) is sent to the server as Krunker sends it.
+- **More of Krunker's settings:** **Nametag Scale**, **Dynamic HP Bars**, **Classic Medals**, and medal scale, position and colour. Show Ping now imports and exports with your Krunker settings.
+- **Show own body.** A just-for-fun setting under Settings > Gameplay > View model: look down to see your own chest, belly and legs, like in CS2. Off by default (`cl_show_body`).
+- **Capture the Flag** has a flag status box in the Krodin-style HUD.
+- **New knives:** the Hackusate knife is drawn as Krunker's colour-cycling wireframe, and Ametwista, Carol Bell, Ginger Bread, Gingerblade and Snowpiercer are added.
+
+### Changes
+
+- **No more orange patches on the ground.** Flat ground and wall textures had blotchy rectangles of a slightly different colour. Textures now look exactly like Krunker's.
+- **Health bars follow crouching at once.** When a player crouches or stands, their health bar now snaps to the new height instead of sliding, and it appears at full strength the moment they come into view.
+- **Classic FFA:** no throwing knives (melee is a punch), and slide perks follow Krunker's rules.
+- **Blaster bolts start at the gun's barrel** instead of the middle of your screen, so they no longer flash you on every shot.
+- **Sensitivity is easier to find.** The main row is now called **Sensitivity (cm/360)**, and searching "hipfire" still finds it.
+- **Joining is more reliable.** A single lost packet no longer makes a join fail with a timeout.
+- **Expired logins no longer get stuck.** If your saved login has expired and you join as a guest, Krodin now joins as a guest instead of hanging after the browser helper loads the game.
+- **The Bombardment bomb and the Kranked FFA countdown beep** were missing from release builds. They're included now.
+- **Graphics driver reset reports** name the renderer that hit it and keep the reason Windows gave.
+
+### Also included: the 0.7.1 to 0.7.5 patches
+
+Coming from 0.7.0? These patches are part of 0.8.0 too:
+
+- **Discord Rich Presence works on Windows**, an **Aspect ratio** setting, and experimental **Lua scripting** (0.7.1).
+- **Classic FFA, Chaos Snipers, Kranked FFA, Capture the Flag, Kill Confirmed and Deposit** in Krunker lobbies, rockets drawn in flight, kill effects and medal settings (0.7.2).
+- **Works with Krunker's newer build** again, with its weapon balance (0.7.3).
+- **Weapon skins**, console cfg files with a Krunker settings converter, impact smoke and instant sniper zoom (0.7.4).
+- **Fixed the Invalid Version issue**, Krunker's latest weapon balance, and an experimental **Direct3D 11 renderer** with automatic fallback (0.7.5).
+
+If you said yes to automatic updates, Krodin offers this update the next time you start it.
+
+### Complete list of changes
+
+- Map lighting and fog that match Krunker
+- Akimbo Pistol and Noob Tube in Krunker lobbies
+- War Machine, Juggernaut, Slimer and Airdrop killstreaks, with the Interact bind (G)
+- Gun Game weapon promotions and setbacks
+- Double-sided, cut-out and see-through weapon skins on every gun, and skins with their own gun model
+- Spectate switch in lobbies that allow spectators
+- Automatic rejoin for custom comp lobbies
+- Off, Dynamic, Shapes, Layered, Image and Precision crosshairs, and Shapes and Image throwing crosshairs
+- Mouse wheel weapon switching with Scroll Direction
+- Show Network Stats and Lag Compensation
+- Nametag Scale, Dynamic HP Bars, Classic Medals and medal scale, position and colour
+- Show own body (cl_show_body)
+- Capture the Flag flag status box in the Krodin-style HUD
+- Hackusate wireframe knife and five new knives
+- Fixed orange patches on ground and wall textures
+- Health bars snap to crouch height and appear at once
+- Classic FFA throwing-knife ban and slide perks
+- Blaster bolts drawn from the barrel
+- Sensitivity (cm/360) label
+- Fixed joins failing after one lost packet
+- Fixed joining as a guest with an expired login
+- Bombardment bomb and Kranked FFA beep included in release builds
+- Clearer graphics driver reset reports
+
 ## Krodin v0.7.5-beta.1
 
 Krunker's latest update, plus an experimental Direct3D 11 renderer for GPUs that struggle with OpenGL or Vulkan.
