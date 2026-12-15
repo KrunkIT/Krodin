@@ -1,5 +1,56 @@
 # Changelog
 
+## Krodin v0.9.0-beta.1
+
+Krunker's last three secondaries, teleporters, an anonymous mode, a chat box you can scroll, muzzle flashes and shell casings, and a tidier settings page.
+
+### New
+
+- **Zapper, Boulder and Compressor.** Krunker's three remaining secondaries. Zapper hits show the "xN" Zapped medal, the Zapped perk icon and the bite sound, like in Krunker.
+- **Teleporters.** Maps with teleporters now send you through them the way Krunker does, including the exit direction and the momentum stop.
+- **Muzzle flash and shell casings.** Guns flash at the barrel with Krunker's screen glow, and throw shell casings with their sound. The Sniper Rifle's scope flap is drawn and swings as you move. All of them follow Krunker's effect settings.
+- **Every Krunker effect setting.** Settings > Effects now has all of Krunker's effect switches, plus screen shake (the Nuke shakes the screen, like in Krunker). Kill effects and explosions are separate settings.
+- **Anonymous mode.** Hides everyone's real name on your screen, yours included. Players get random generated names for the lobby, and clan tags, levels, badges and names inside chat messages are hidden too. Turn it on in Settings > HUD > Privacy, or bind **Toggle anonymous mode**.
+- **Chat box upgrades.**
+  - Chat shows in the menu, where Krunker shows it (**Show chat in menu**, on by default).
+  - The mouse wheel scrolls back through chat while you type, or over the chat in the menu, with a Krunker-style scrollbar.
+  - When you've scrolled up, new messages (kills included) no longer pull you back down. Closing chat jumps back to the newest line.
+- **K.P.D calls.** Level 5 and above can call the K.P.D on a player from the Player List, with Krunker's confirm popup, phone, ringing and answer.
+- **Bombardment and Juggernaut Suit.** Bombardment bombs fall at Krunker's speeds with their smoke trails, and a player on a Juggernaut streak wears Krunker's Killstreak Suit.
+- **Local Practice:** the Rocket Launcher and Noob Tube fire real projectiles, and the Crossbow's damage scales with how long you charged it, like Krunker.
+- **A caster-style spectate screen.** While spectating you get a round strip and team scores at the top, a total kills box, a card for every player along the bottom with health, weapon, kills and deaths, and a bar for the player you're following. Chat sits above the left team's cards.
+
+### Changes
+
+- **A cleaner settings page.** The long explanations under settings are gone. Rest the mouse on a setting (or select it with Tab or a controller) and a short tooltip explains it. Only a few short warnings stay on the page.
+- **Fewer INVALID VERSION kicks.** When Krunker changes the value that causes them, Krodin can now pick up the fix at startup, without waiting for a new release.
+- **No more crashes while minimised.** Krodin no longer sends work to the graphics card while the window is minimised. This could crash some NVIDIA systems with Reflex on.
+- **The game keeps running while you drag or resize the window.**
+- **Damage indicators** no longer show arrows from the shots that killed you after you respawn.
+- **The log file is now `krodin.log`** and records your graphics card, driver and Reflex state, which helps with bug reports.
+
+If you said yes to automatic updates, Krodin offers this update the next time you start it.
+
+### Complete list of changes
+
+- Zapper, Boulder and Compressor, with the Zapped medal, perk icon and bite sound
+- Teleporters
+- Muzzle flash, shell casings and the Sniper scope flap
+- All of Krunker's effect settings, screen shake, and Nuke screen shake
+- Separate kill effects and explosions settings
+- Anonymous mode (setting and bind)
+- Chat in the menu, chat scrolling with a scrollbar, and scroll position kept on new messages
+- K.P.D calls from the Player List
+- Bombardment bomb speed and trails, and the Juggernaut Suit
+- Local Practice: Rocket Launcher and Noob Tube projectiles, and Crossbow charge damage
+- Caster-style spectate screen
+- Settings explanations moved into tooltips
+- Krunker protocol fix picked up at startup (INVALID VERSION)
+- No graphics work while minimised
+- Game keeps running while the window is dragged or resized
+- Damage indicators cleared on respawn
+- Log renamed to krodin.log, with graphics and Reflex details
+
 ## Krodin v0.8.0-beta.1
 
 Krunker's lighting, six more weapons and killstreaks, weapon skins on every gun, spectating, and many more of Krunker's settings.
