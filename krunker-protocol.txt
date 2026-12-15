@@ -1,0 +1,4 @@
+# Krunker protocol values Krodin reads at runtime. Raise revision on every change.
+revision = 1
+build = GfyT4
+counter_increment = 2
