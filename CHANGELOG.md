@@ -1,5 +1,34 @@
 # Changelog
 
+## Krodin v0.9.1-beta.1
+
+An automatic matchmaker, a debug window for everyone, more network stats, and a new ping graph.
+
+### New
+
+- **Find match (F6).** Press F6 in the menu, the pause menu or the end screen and Krodin scans Krunker's public lobbies and joins the best one for you. Press F6 again or Escape to stop.
+  - **Lobby filters** (Settings > Gameplay > Matchmaker) choose the modes, maps and regions it may pick, with **All** and **None** buttons on each tab. Star a mode or map to prefer it, and the number shows its rank.
+  - It also takes a minimum and maximum player count and a minimum time left, and can rank by player count before ping.
+  - **Keep searching** retries every few seconds until a lobby fits.
+  - A short scan animation shows the lobbies it checked and the one it picked. You can turn it off.
+- **Debug window (F3).** The Performance, Network and Player panels are now in every build. They cover FPS and frame times, your connection's round trip, jitter and corrections, and your own position and movement, with Copy buttons for bug reports. Bind it in Settings > Key binds.
+- **More network stats.** Show Network Stats (Settings > HUD) now also shows your real round trip to the game server, measured two ways, and how much data had to be resent.
+
+### Changes
+
+- **The ping graph is a line graph** instead of bars. It has reference lines and the current value at the end, and lost pings show as a break in the line.
+- **Krodin uses less upload bandwidth in Krunker lobbies.**
+
+If you said yes to automatic updates, Krodin offers this update the next time you start it.
+
+### Complete list of changes
+
+- Find match (F6) with lobby filters, starred modes and maps, and Keep searching
+- Debug window (F3) with Performance, Network and Player panels in every build
+- Round trip and resent data in Show Network Stats
+- Line-style ping graph
+- Less upload bandwidth in Krunker lobbies
+
 ## Krodin v0.9.0-beta.1
 
 Krunker's last three secondaries, teleporters, an anonymous mode, a chat box you can scroll, muzzle flashes and shell casings, and a tidier settings page.
