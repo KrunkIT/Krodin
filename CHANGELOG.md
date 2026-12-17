@@ -1,5 +1,44 @@
 # Changelog
 
+## Krodin v0.9.2-beta.1
+
+Custom knife skins, glowing skins, Krunker-accurate UI scaling, and a fix for screen sharing in Fullscreen.
+
+### New
+
+- **Custom knife skins.** Pick them in the Melee Skin picker, where they're listed first under "Custom". Five come built in: **Galaxy Steelfang**, **Plasma Steelfang**, **Hackusate Ball**, **Codefall Ball** and **1Ad-dA0 Ball**.
+  - Make your own: put a folder with a `skin.json` in `%LOCALAPPDATA%\Krodin\custom-skins\melee`. A skin can use one of Krunker's knife models or your own, with your own texture, one of Krunker's skin shaders and an optional glow. The README lists every option.
+  - **Reload custom** in the picker loads new or changed skins without restarting.
+  - Custom skins are cosmetic and only you see them, on your knife and in your loadout.
+- **Glowing skins.** Weapon and knife skins that glow in Krunker now glow in Krodin too, pulse included. Turn it off with Settings > Effects > **Skin Glow**.
+
+### Changes
+
+- **UI scaling now matches Krunker.** The crosshair, nametags, health bars, hitmarker, damage indicators and the charge bar now come out the same size as in Krunker at the same UI Scale setting. Menus follow the UI Scale slider too, and the slider previews live. With UI Scaling off, Krodin follows your Windows display scale, like the browser does.
+- **Team end-of-match board.** In team modes the end table is grouped by team, with each team's name, score and the winner's trophy. Players who left still show under their team.
+
+### Fixes
+
+- **Screen sharing in Fullscreen.** OBS Display Capture and Discord screen share now work with Display Mode set to Fullscreen on Vulkan.
+- **Spectating objective scores.** When spectating Hardpoint, the Obj value on the player cards now updates, and modes without an objective no longer show Obj.
+- **Raynb0w knife.** Its pattern now scrolls like in Krunker.
+- **Spawning on Atomic.** Spawning in one area of Atomic could show a suicide message and leave you stuck as a ghost. That no longer happens.
+- **F3 debug window.** Long lines no longer run into each other.
+
+If you said yes to automatic updates, Krodin offers this update the next time you start it.
+
+### Complete list of changes
+
+- Custom knife skins, with five built in and a folder for your own
+- Glow on weapon and knife skins, with a Skin Glow setting
+- UI scaling matches Krunker, and menus follow the UI Scale slider
+- Team-grouped end-of-match board
+- Screen sharing works in Fullscreen on Vulkan
+- Objective scores update while spectating
+- Raynb0w knife pattern scrolls
+- No more ghosting after spawning in one area of Atomic
+- F3 debug window text no longer overlaps
+
 ## Krodin v0.9.1-beta.1
 
 An automatic matchmaker, a debug window for everyone, more network stats, and a new ping graph.
