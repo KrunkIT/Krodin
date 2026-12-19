@@ -1,5 +1,43 @@
 # Changelog
 
+## Krodin v1.0.0
+
+Krodin 1.0 runs on Linux and macOS as well as Windows. The game itself is the same as 0.9.3.
+
+### New
+
+- **Linux.** Download `Krodin-Linux-1.0.0-41ce532.tar.gz`, extract it anywhere and run `./krodin_client`. It runs on x86-64 Ubuntu 22.04 or newer, Debian 12, Fedora and Arch (including CachyOS), on Wayland or X11.
+  - Install the libraries it needs first if your system lacks them (`README-TESTERS.txt` in the download has the command for your distro): GLFW 3, the Vulkan loader, and WebKitGTK 4.1 for **Login**.
+  - `./install-desktop-entry.sh` adds Krodin to your application menu.
+  - Your login is kept in your desktop keyring (GNOME Keyring, KWallet), or in a file only you can read when there is none.
+  - Settings are in `~/.config/krodin`, logs in `~/.local/state/krodin/logs`, mods and scripts in `~/.local/share/krodin`. Settings > Gameplay > **Open logs folder** opens the logs.
+- **macOS** (Apple Silicon: M1 or newer). Download `Krodin-1.0.0-macos-arm64.dmg` (or the `.zip`) and drag **Krodin** to Applications.
+  - The app isn't notarized by Apple yet, so the first time you open it macOS blocks it: open **System Settings > Privacy & Security** and click **Open Anyway**. `README-MACOS.txt` in the download walks through it.
+
+### Fixes
+
+- **Clearer log hints.** Error messages that said "see logs/krodin.log" now say "see krodin.log (Settings > Open logs folder)", which is where the log actually is.
+
+If you said yes to automatic updates on Windows, Krodin offers this update the next time you start it. On macOS and Linux, download 1.0 from this page. From 1.0 on, Krodin on macOS updates itself too when it's in your Applications folder; on Linux, download each new version from the releases page.
+
+### Downloads
+
+| | File |
+| --- | --- |
+| Windows installer | `Krodin-Setup-1.0.0.exe` |
+| Windows zip | `Krodin-1.0.0-41ce532.zip` |
+| macOS (Apple Silicon) | `Krodin-1.0.0-macos-arm64.dmg` / `.zip` |
+| Linux (x86-64) | `Krodin-Linux-1.0.0-41ce532.tar.gz` |
+
+`SHA256SUMS.txt` lists the checksum of every download, and the installer, the zips and the tarball each have a `.sha256` file beside them.
+
+### Complete list of changes
+
+- Native Linux build (x86-64, Wayland and X11) with Login through WebKitGTK and the keyring
+- macOS build for Apple Silicon (Krodin.app, dmg and zip)
+- Log hints in error messages point at Settings > Open logs folder
+
+
 ## Krodin v0.9.3-beta.1
 
 Live damage and accuracy for comp, a head-to-head board, logging in with an email code, and Krunker's colour filters.
