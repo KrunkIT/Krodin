@@ -1,5 +1,35 @@
 # Changelog
 
+## Krodin v0.9.3-beta.1
+
+Live damage and accuracy for comp, a head-to-head board, logging in with an email code, and Krunker's colour filters.
+
+### New
+
+- **Live Damage and Accuracy.** In comp, ranked and team lobbies the Tab board shows how much damage each player has dealt and their accuracy, updated live while you play or spectate. The end-of-match table shows them too. Your own numbers are exact; other players' numbers are worked out from what the game shows, and are marked with ≈. Turn them off with Settings > HUD > **Damage and accuracy**.
+- **Head to Head.** Hold **J** in a team lobby, playing or spectating, to see each player's kills against each player on the other team, with their K/D and headshots against that player and each team's totals. You can rebind it under Controls > **Head to head**.
+- **Log in with an email code.** Login now asks for your account's email, and Krunker emails you a 6-digit code to type in. No browser window needed. Accounts with two-factor authentication also work. **Log in with browser** is still there for username logins.
+  - You stay logged in between launches, and the login renews itself.
+- **Log in or out mid-match.** Logging in during a match as a guest switches that match to your account without leaving it. Logging out mid-match keeps you in the match as a guest (in ranked, the match stays on your account).
+- **Krunker's colour filters.** **Saturation (In-game)** now has Krunker's full range, and **Color Hue (In-game)**, **Saturation (UI)** and **Color Hue (UI)** are new. All four are in Settings > HUD > Editing, as in Krunker (Saturation moved there from Visuals > Image), and they're imported and exported with Krunker settings.
+
+### Fixes
+
+- **Spawning as a guest.** Joining with your account and clicking Play straight away could put you in the match as a Guest. Krodin now waits for your account to load first.
+- **Holding Backspace.** Holding Backspace in a menu text box now keeps deleting, instead of deleting one character.
+
+If you said yes to automatic updates, Krodin offers this update the next time you start it.
+
+### Complete list of changes
+
+- Live Damage and Accuracy on the Tab board and end table in comp, ranked and team lobbies
+- Head to Head board on J
+- Email-code login without a browser window, with automatic renewal
+- Logging in and out during a match
+- Saturation and Color Hue for the game and the UI, as in Krunker
+- No more joining as a Guest when clicking Play quickly after logging in
+- Holding Backspace keeps deleting in menu text boxes
+
 ## Krodin v0.9.2-beta.1
 
 Custom knife skins, glowing skins, Krunker-accurate UI scaling, and a fix for screen sharing in Fullscreen.
