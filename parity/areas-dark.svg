@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="362" viewBox="0 0 720 362" role="img" aria-label="Krunker parity by area, 65% overall">
-<title>Krunker parity by area: 65% overall</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="362" viewBox="0 0 720 362" role="img" aria-label="Krunker parity by area, 66% overall">
+<title>Krunker parity by area: 66% overall</title>
 <defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#338ced" fill-opacity="0.35"/><rect width="3" height="6" fill="#338ced"/></pattern></defs>
 <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
-<text x="0" y="22" font-size="18" font-weight="600" fill="#e6edf3">Krunker parity: 65%</text>
-<text x="0" y="42" font-size="12" fill="#9198a1">274 features counted: 140 done, 74 partial, 60 missing (done = 1, partial = 0.5)</text>
+<text x="0" y="22" font-size="18" font-weight="600" fill="#e6edf3">Krunker parity: 66%</text>
+<text x="0" y="42" font-size="12" fill="#9198a1">274 features counted: 144 done, 74 partial, 56 missing (done = 1, partial = 0.5)</text>
 <g><title>Movement: 100% (13 done, 0 partial, 0 missing)</title>
 <text x="190" y="77" font-size="13" text-anchor="end" fill="#e6edf3">Movement</text>
 <rect x="200" y="67" width="340" height="12" rx="4" fill="#262c36"/>
@@ -31,20 +31,20 @@
 <rect x="200" y="157" width="272.0" height="12" rx="4" fill="#338ced"/>
 <text x="552" y="167" font-size="13" font-weight="600" fill="#e6edf3">90%</text>
 <text x="598" y="167" font-size="12" fill="#9198a1">8 / 2 / 0</text></g>
-<g><title>HUD &amp; menus: 68% (30 done, 8 partial, 12 missing)</title>
+<g><title>HUD &amp; menus: 72% (32 done, 8 partial, 10 missing)</title>
 <text x="190" y="197" font-size="13" text-anchor="end" fill="#e6edf3">HUD &amp; menus</text>
 <rect x="200" y="187" width="340" height="12" rx="4" fill="#262c36"/>
-<rect x="406.0" y="187" width="52.4" height="12" rx="4" fill="url(#hatch)"/>
-<rect x="200" y="187" width="204.0" height="12" rx="4" fill="#338ced"/>
-<text x="552" y="197" font-size="13" font-weight="600" fill="#e6edf3">68%</text>
-<text x="598" y="197" font-size="12" fill="#9198a1">30 / 8 / 12</text></g>
-<g><title>Settings: 55% (10 done, 12 partial, 7 missing)</title>
+<rect x="419.6" y="187" width="52.4" height="12" rx="4" fill="url(#hatch)"/>
+<rect x="200" y="187" width="217.6" height="12" rx="4" fill="#338ced"/>
+<text x="552" y="197" font-size="13" font-weight="600" fill="#e6edf3">72%</text>
+<text x="598" y="197" font-size="12" fill="#9198a1">32 / 8 / 10</text></g>
+<g><title>Settings: 62% (12 done, 12 partial, 5 missing)</title>
 <text x="190" y="227" font-size="13" text-anchor="end" fill="#e6edf3">Settings</text>
 <rect x="200" y="217" width="340" height="12" rx="4" fill="#262c36"/>
-<rect x="319.2" y="217" width="138.7" height="12" rx="4" fill="url(#hatch)"/>
-<rect x="200" y="217" width="117.2" height="12" rx="4" fill="#338ced"/>
-<text x="552" y="227" font-size="13" font-weight="600" fill="#e6edf3">55%</text>
-<text x="598" y="227" font-size="12" fill="#9198a1">10 / 12 / 7</text></g>
+<rect x="342.7" y="217" width="138.7" height="12" rx="4" fill="url(#hatch)"/>
+<rect x="200" y="217" width="140.7" height="12" rx="4" fill="#338ced"/>
+<text x="552" y="227" font-size="13" font-weight="600" fill="#e6edf3">62%</text>
+<text x="598" y="227" font-size="12" fill="#9198a1">12 / 12 / 5</text></g>
 <g><title>Skins &amp; cosmetics: 17% (1 done, 8 partial, 20 missing)</title>
 <text x="190" y="257" font-size="13" text-anchor="end" fill="#e6edf3">Skins &amp; cosmetics</text>
 <rect x="200" y="247" width="340" height="12" rx="4" fill="#262c36"/>
