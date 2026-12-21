@@ -1,5 +1,44 @@
 # Changelog
 
+## Krodin v1.1.0
+
+HUD themes, HUD stretch, Krunker-accurate map colours, and more of Krunker's settings.
+
+### New
+
+- **HUD themes.** Restyle the HUD from a small Lua file, like a custom CSS. Three samples are included: **quake** (inspired by Reizu's Quake custom CSS), **cookies** (a port of Cookies' Krunker CSS) and **rot** (a port of Rot's Krunker CSS). Turn one on in the console with `cl_hud_theme cookies`. Themes live in `%LOCALAPPDATA%\Krodin\themes`.
+- **HUD stretch.** Stretch the HUD to 4:3, 5:4 or 16:10 without a stretched resolution: Settings > HUD > Style > **HUD stretch**, or `cl_hud_stretch`.
+- **Maps look like Krunker's.** Map blocks now get Krunker's shading and colour boost.
+- **Krunker graphics settings** under Settings > Video > Quality: **Map Details**, **Old Shading**, **Antialiasing**, **Low Spec**, **No Textures** and **Weapons Shine**.
+- **More Krunker settings:** Death Markers, Show UI, Show Score Counter, the Original end scoreboard, Wall Slide/Jump Lean, Speed Lines, Vignette, Tracer Offset, Hitmarker Anim Speed and a toggle option for the Tab leaderboard.
+- **HUD elements** (ammo, health, timer, leaderboard, weapons) can be moved, scaled and hidden from the console. `hud_list` shows the settings.
+- **Scripting.** Scripts can read your ammo and draw text on the HUD. An example ammo counter is included.
+
+### Fixes
+
+- Head to Head and live Damage and Accuracy carry on when a logged-in player rejoins, and no longer count warmup.
+- The spectator bar shows kill streaks in Krunker lobbies.
+- Mod installs retry when antivirus briefly holds the files.
+- The lobby's **Customize** button matches the class box.
+
+If you said yes to automatic updates on Windows, Krodin offers this update the next time you start it. On macOS, Krodin 1.0 in your Applications folder offers it itself. On Linux, download it from this page.
+
+### Known issues
+
+- **macOS** needs macOS 27.2 or newer, not 14 as the 1.0 notes said (1.0 too). A fix for older versions is in progress.
+- The macOS app isn't notarized yet: on first launch, open **System Settings > Privacy & Security** and click **Open Anyway**.
+
+### Downloads
+
+| | File |
+| --- | --- |
+| Windows installer | `Krodin-Setup-1.1.0.exe` |
+| Windows zip | `Krodin-1.1.0-0a5658d.zip` |
+| macOS (Apple Silicon) | `Krodin-1.1.0-macos-arm64.dmg` / `.zip` |
+| Linux (x86-64) | `Krodin-Linux-1.1.0-0a5658d.tar.gz` |
+
+`SHA256SUMS.txt` lists the checksum of every download.
+
 ## Krodin v1.0.0
 
 Krodin 1.0 runs on Linux and macOS as well as Windows. The game itself is the same as 0.9.3.
