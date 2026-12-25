@@ -1,5 +1,56 @@
 # Changelog
 
+## Krodin v1.2.0
+
+Match recording and replays, real ping, accurate live damage, and a fix for the random shot when you spawn.
+
+### New
+
+- **Match replays.** Press **F9** to record a match you play or spectate, then watch it from the new **Replays** page: pause, change speed, skip around and switch between players. Recording stops by itself 10 seconds after the match ends. The files are small, stay on your PC and survive a crash.
+- **Queue pop alert.** When your ranked match is found while you're tabbed out, Krodin plays a sound and flashes the taskbar. On Windows you get a notification too. Change it in Settings > Audio.
+- **Real ping.** Krunker only shows about half of your real ping. Krodin now shows the real one, as a number in the Player List too. **If a ping looks twice as high as before, the connection hasn't changed.**
+- **More console settings.** Almost everything in Settings now works from the console and cfgs too. See `cfg-samples/sample.cfg` for examples.
+- **Converted Krunker cfgs include key binds.** This goes for the included player cfgs too, so running one also changes your keys.
+- **Game FPS limit up to 5000.**
+- **One Renderer setting** for OpenGL, Vulkan and DirectX 11.
+- **HUD themes** can have a separate reload bar and centre the ammo.
+
+### Fixes
+
+- No more random shot when you spawn. Your first shot of each life now waits until your weapon is up, like in Krunker.
+- You can leave Spectate and play without leaving the lobby.
+- Live Damage is now almost always the same as Krunker's final number. A `+` means you joined late, so the real number may be higher.
+- Spectating shows player names instead of "Player N".
+- Alpha is blue and Bravo is red, like Krunker's end screen.
+- Logging in with an email code works when joining asks for a CAPTCHA.
+- The ranked map picker is gone, because Krunker's matchmaker ignored it.
+
+### Faster
+
+- DirectX 11 needs about a quarter less GPU time to draw the map (measured on an NVIDIA card).
+- Less work for the HUD, nametags and map, with fewer frame spikes from nametags.
+- NVIDIA Reflex now reaches FPS limits above 333.
+
+### macOS and Linux
+
+- **Experimental: support for macOS 14 and newer.** 1.1.0 needed macOS 27.2. We haven't been able to test it on macOS 14 itself yet, so tell us if something breaks.
+- **Smoother on Mac.** New installs start with a 240 FPS limit, which stops stutters in windowed mode. Already using Krodin on Mac? Set **Settings > Video > Game FPS limit** to 240.
+- The macOS app isn't notarized yet: on first launch, open **System Settings > Privacy & Security** and click **Open Anyway**.
+- **Known issue on Linux:** pasting into text boxes may not work. Try **Left Ctrl+V**. A fix is planned.
+
+If you said yes to automatic updates on Windows, Krodin offers this update the next time you start it. On macOS, Krodin offers it itself from your Applications folder. On Linux, download it from this page.
+
+### Downloads
+
+| | File |
+| --- | --- |
+| Windows installer | `Krodin-Setup-1.2.0.exe` |
+| Windows zip | `Krodin-1.2.0-2c3d3e7.zip` |
+| macOS (Apple Silicon) | `Krodin-1.2.0-macos-arm64.dmg` / `.zip` |
+| Linux (x86-64) | `Krodin-Linux-1.2.0-2c3d3e7.tar.gz` |
+
+`SHA256SUMS.txt` lists the checksum of every download.
+
 ## Krodin v1.1.0
 
 HUD themes, HUD stretch, Krunker-accurate map colours, and more of Krunker's settings.
